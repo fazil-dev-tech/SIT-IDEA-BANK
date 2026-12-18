@@ -1,5 +1,10 @@
 <div align="center">
 
+  <img src="docs/assets/hero-banner.svg" alt="SIT IDEA BANK — Native Kotlin Jetpack Compose Banking App" width="100%" />
+
+  <br />
+  <br />
+
   <img src="https://img.shields.io/badge/Status-Active-success?style=for-the-badge" alt="Status" />
   <img src="https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Platform: Android" />
   <img src="https://img.shields.io/badge/Language-Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Language: Kotlin" />
